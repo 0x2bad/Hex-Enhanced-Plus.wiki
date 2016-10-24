@@ -1,6 +1,24 @@
 # Changelog
 
-* __1.0.0 Initial release__
+* __1.0.2 Hotfix__
+    * __Fixes__
+
+      ♦ Infinite scroll now works on forums even if you are not logged in
+    * __New Features__
+
+      ♦ You can now export all the IPs from your HDB that do not have any viruses installed
+
+* __1.0.1 Hotfix__
+    * __Fixes__
+
+      ♦ Fixed email mass selecting for emails from `Social` & `Badge Advisor`
+    * __New Features__
+
+      ♦ Added advanced search feature to HDB
+
+      ♦ Added new section in HDB that keeps track of all the IPs that have been automatically removed from your HDB because of the following reasons: IP reset, Password reset, virus stopped working
+
+* __1.0.0 Closed Beta Release__
     * __New Features__
 
       ♦ Fixed pie chart on the external hard drive page
@@ -48,10 +66,3 @@
       ♦ Added ability to hide HE2's banner
 
       ♦ Added infinite scrolling to forums
-    * __Closed Beta Fixes & Additions__
-
-      ♦ Fixed email mass selecting for emails from `Social` & `Badge Advisor`
-
-      ♦ Added advanced search feature to HDB
-
-      ♦ Added new section in HDB that keeps track of all the IPs that have been automatically removed from your HDB because of the following reasons: IP reset, Password reset, virus stopped working
