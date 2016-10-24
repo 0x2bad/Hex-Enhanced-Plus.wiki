@@ -3,6 +3,10 @@
 * __1.0.2 Hotfix__
     * __Fixes__
 
+      ♦ Fixed `Copy to Clipboard` button duplication when exporting IP with no viruses from your HDB
+* __1.0.2 Hotfix__
+    * __Fixes__
+
       ♦ Infinite scroll now works on forums even if you are not logged in
     * __New Features__
 
