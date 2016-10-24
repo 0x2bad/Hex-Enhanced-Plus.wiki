@@ -1,0 +1,53 @@
+# Changelog
+
+* __1.0.0 Initial release__
+    * __New Features__
+
+      ♦ Fixed pie chart on the external hard drive page
+
+      ♦ Fixed top 7 users window in control panel
+
+      ♦ Fixed email button in profiles
+
+      ♦ Fixed `The Team` page in forums
+
+      ♦ Fixed typo on the FBI page
+
+      ♦ Fixed account password reset in settings menu
+
+      ♦ Removed masked fields from BTC buy & sell menu
+
+      ♦ Increased BTC buy limit cap
+
+      ♦ Added new buttons to BTC buy & sell menu to quickly buy or sell as much BTC as possible
+
+      ♦ Added new button to BTC transfer menu that allows you to quickly transfer all BTC from the account
+
+      ♦ Added new button to BTC transfer menu that allows you to quickly fill out receiver's field with your own address
+
+      ♦ Added BTC calculator to the BTC market that allows you to easily convert money from USD to BTC and from BTC to USD
+
+      ♦ Added BTC price history graph to the BTC market
+
+      ♦ Added option to toggle in game sidebar menu
+
+      ♦ Added mass emailing feature (limited to 25 users per email)
+
+      ♦ Added email mass delete feature
+
+      ♦ Added new page where you can whitelist friendly IPs (When connecting to whitelisted IP then you will be presented with a warning)
+
+      ♦ Added research calculator (This is not 100% accurate and will only give you only estimated time that you can keep on researching with your current money)
+
+      ♦ Added HDB sorting
+
+      ♦ Added a warning for when you click a link that directs you to the ISP page
+
+      ♦ Added task progress following to the tab title
+
+      ♦ Added ability to hide HE2's banner
+
+      ♦ Added infinite scrolling to forums
+    * __Closed Beta Fixes__
+
+      ♦ Fixed email mass selecting for emails from `Social` & `Badge Advisor`
