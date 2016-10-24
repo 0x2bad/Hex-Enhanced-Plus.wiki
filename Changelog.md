@@ -1,6 +1,6 @@
 # Changelog
 
-* __1.0.2 Hotfix__
+* __1.0.3 Hotfix__
     * __Fixes__
 
       ♦ Fixed `Copy to Clipboard` button duplication when exporting IP with no viruses from your HDB
