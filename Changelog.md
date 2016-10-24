@@ -1,5 +1,13 @@
 # Changelog
 
+* __1.0.4 Hotfix__
+    * __Fixes__
+
+      ♦ Fixed an issue in the code which messed up XHD pie chart
+
+      ♦ Fixed typo on HDB statistics tab
+
+      ♦ Fixed `X` button on warning message when connecting to whitelisted IP
 * __1.0.3 Hotfix__
     * __Fixes__
 
