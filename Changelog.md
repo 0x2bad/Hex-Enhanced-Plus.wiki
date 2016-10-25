@@ -1,5 +1,10 @@
 # Changelog
 
+* __1.0.5 Hotfix__
+    * __Fixes__
+
+      ♦ Fixed an issue where HDB sorting did not sort servers with 1 Gbit/s internet speed
+
 * __1.0.4 Hotfix__
     * __Fixes__
 
