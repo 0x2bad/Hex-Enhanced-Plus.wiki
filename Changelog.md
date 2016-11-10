@@ -1,5 +1,13 @@
 # Changelog
 
+* __1.0.6__
+    * __Fixes__
+
+      ♦ Fixed Friendly IP deleting
+    * __New Features__
+
+      ♦ Added settings, they can be found in the footer next to "You are using HexEnhanced+ v*.*.*".
+
 * __1.0.5 Hotfix__
     * __Fixes__
 
