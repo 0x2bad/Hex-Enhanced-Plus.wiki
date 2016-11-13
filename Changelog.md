@@ -1,12 +1,19 @@
 # Changelog
 
+* __1.1.0 - Public Release__
+    * __New Features__
+
+      ♦ Added a process guard which sends a notification and plays a sound when a process completes.
+
+      ♦ Added a bunch of extra settings.
+
 * __1.0.6__
     * __Fixes__
 
       ♦ Fixed Friendly IP deleting
     * __New Features__
 
-      ♦ Added settings, they can be found in the footer next to "You are using HexEnhanced+ v*.*.*".
+      ♦ Added settings, they can be found in the footer next to "You are using HexEnhanced+ v1.0.6".
 
 * __1.0.5 Hotfix__
     * __Fixes__
